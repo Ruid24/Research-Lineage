@@ -1,0 +1,26 @@
+# Local project data, unpublished conversations, working copies and tools.
+.lineage/
+示例项目/
+对话.txt
+.dev/
+.codex/
+.agents/
+.env
+.env.*
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.py[cod]
+*.sqlite*
+*.db
+*.db-*
+*.log
+*.zip
+*.bundle
+*.pem
+*.key
+lineage.json
+Thumbs.db
+.DS_Store
+/tmp*/

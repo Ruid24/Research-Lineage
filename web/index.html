@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="token" content="__TOKEN__">
+  <title>Research Lineage · 科研文件溯源</title>
+  <link rel="icon" href="/logo.svg">
+  <link rel="stylesheet" href="/app.css">
+  <link rel="stylesheet" href="/cards.css">
+  <link rel="stylesheet" href="/workspace.css">
+  <script defer src="/marked.min.js"></script>
+  <script defer src="/purify.min.js"></script>
+  <script defer src="/layout.js"></script>
+  <script defer src="/series.js"></script>
+  <script defer src="/stacks.js"></script>
+  <script defer src="/stack-ui.js"></script>
+  <script defer src="/overview.js"></script>
+  <script defer src="/flow.js"></script>
+  <script defer src="/fan.js"></script>
+  <script defer src="/modules.js"></script>
+  <script defer src="/module-ui.js"></script>
+  <script defer src="/board.js"></script>
+  <script defer src="/windowing.js"></script>
+  <script defer src="/app.js"></script>
+</head>
+<body>
+<div id="rail">
+  <div class="brand"><img width="38" height="38" src="/logo.svg" alt=""><span>Research<br>Lineage</span></div>
+  <nav></nav>
+  <div id="railMore"></div>
+  <div id="railFoot"></div>
+</div>
+<header>
+  <div id="railToggle"></div>
+  <div id="project"></div>
+  <div class="spacer"></div>
+  <div id="actions"></div>
+</header>
+<main>
+  <section>
+    <div id="tools"></div>
+    <div id="matches" hidden></div>
+    <div id="canvas">
+      <div id="world"></div>
+      <div id="fan" hidden></div>
+      <div id="marquee" hidden></div>
+      <div id="overview" role="slider" tabindex="0" aria-label="全图纵向导航" aria-orientation="vertical" aria-valuemin="0" aria-valuemax="100" title="点击或拖动，快速定位到图中任意一行" hidden>
+        <canvas></canvas><canvas class="marks"></canvas><div></div>
+      </div>
+      <div id="hoverInfo" hidden></div>
+      <div id="empty" hidden></div>
+    </div>
+    <div id="footer"></div>
+    <div id="list" hidden></div>
+    <div id="selection" hidden></div>
+  </section>
+  <aside hidden></aside>
+</main>
+<dialog><form></form></dialog>
+<div id="toast" role="status" hidden></div>
+</body>
+</html>
